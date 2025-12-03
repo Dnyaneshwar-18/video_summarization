@@ -1,0 +1,27 @@
+# ---- Python defaults (keep whatever GitHub template gave you) ----
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+ENV/
+build/
+dist/
+# (other template lines may be here)
+
+# ---- MLflow ----
+mlruns/
+
+# ---- Uploaded & generated video files ----
+static/inputvideo/
+static/outputvideo/
+static/unique/
+static/common/
+
+# ---- Logs ----
+*.log
+
+# ---- OS junk ----
+.DS_Store
+Thumbs.db

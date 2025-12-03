@@ -1,0 +1,12 @@
+
+services:
+  - type: web
+    name: video-summarization
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python app_with_mlflow.py
+    plan: free
+    autoDeploy: false
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.10.13

@@ -1,0 +1,5 @@
+
+flask
+mlflow
+opencv-python
+numpy

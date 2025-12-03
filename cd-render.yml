@@ -1,0 +1,16 @@
+
+name: CD (Render)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+
+jobs:
+  deploy:
+    if: ${{ secrets.RENDER_DEPLOY_HOOK_URL != '' }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger Render deploy
+        run: |
+          curl -sSL -X POST "${{ secrets.RENDER_DEPLOY_HOOK_URL }}"
